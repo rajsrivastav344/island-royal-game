@@ -1,0 +1,62 @@
+name: island_royale
+description: A 2D Top-Down Battle Royale game inspired by PUBG, built with Flutter & Flame.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Game Engine
+  flame: ^1.18.0
+  flame_forge2d: ^0.18.0
+
+  # State Management
+  flutter_bloc: ^8.1.5
+  equatable: ^2.0.5
+
+  # Networking
+  web_socket_channel: ^2.4.5
+
+  # Storage & Persistence
+  shared_preferences: ^2.2.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # UI & Navigation
+  go_router: ^13.2.0
+  google_fonts: ^6.2.1
+
+  # Monetization
+  in_app_purchase: ^3.1.13
+
+  # Utils
+  uuid: ^4.3.3
+  logger: ^2.3.0
+  dio: ^5.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/audio/
+    - assets/tilemaps/
+
+  fonts:
+    - family: GameFont
+      fonts:
+        - asset: assets/fonts/Rajdhani-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Rajdhani-SemiBold.ttf
+          weight: 600
